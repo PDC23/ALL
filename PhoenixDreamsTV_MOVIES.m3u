@@ -1,5 +1,11 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="|CINE|" tvg-logo="https://m.media-amazon.com/images/I/81VqQUOTJEL._AC_UF894,1000_QL80_.jpg",Jesús El Nacimiento 
+http://deluxe-tv.vip:80/movie/chris418usa/wu4e69euq/6220653.mp4
+
+#EXTINF:-1 group-title="|CINE|" tvg-logo="https://peliculas.lavanguardia.com/imagenes/w500/pFU7x7kurooXazRiPdHsN5YAdPH.jpg",El Fantasma de la Opera 
+http://deluxe-tv.vip:80/movie/chris418usa/wu4e69euq/6035500.mp4
+
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2kdEEUkbkJe08kTDMCUbBrZ71Aw.jpg",Chivas vs Cruz Azul
 https://tvf90.com/1.php?stream=foxdeportes
