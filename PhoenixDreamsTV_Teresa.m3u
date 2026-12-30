@@ -1,5 +1,11 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="|CINE|" tvg-logo="https://es.web.img3.acsta.net/r_1280_720/medias/nmedia/00/02/40/57/sierratorride.jpg",Dos mulas y una mujer
+http://deluxe-tv.vip:80/movie/chris418usa/wu4e69euq/6716540.mp4
+
+#EXTINF:-1 group-title="|CINE|" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/8ee35faa9caa282aaf1fa0f8e69417c44f6f6007b98964b23a67a46ed9653146.jpg", Winchester 
+http://mxtv.lat/movie/carlos826/1ee6b6fc1f22dcab/517573.mp4
+
 #EXTINF:-1 group-title="|CINE|" tvg-logo="https://es.web.img2.acsta.net/medias/nmedia/18/89/73/49/20064308.jpg",Jesús El Nacimiento 
 http://deluxe-tv.vip:80/movie/chris418usa/wu4e69euq/6220653.mp4
 
